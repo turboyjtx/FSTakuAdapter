@@ -1,0 +1,6 @@
+framework module AnyThinkFissionSDKAdapter {
+  umbrella header "AnyThinkFissionSDKAdapter.h"
+  export *
+
+  module * { export * }
+}
